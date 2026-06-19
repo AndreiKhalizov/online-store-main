@@ -1,0 +1,1 @@
+import{o as e,t,v as n}from"./_plugin-vue_export-helper-DM_B8mEo.js";var r={};function i(t,r){return n(),e(`div`,null,`О нас`)}var a=t(r,[[`render`,i]]);export{a as default};

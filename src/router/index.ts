@@ -2,8 +2,8 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 
 const router = createRouter({
-  // 👇 Меняем на HashHistory, чтобы работало на GitHub Pages без 404 ошибок
-  history: createWebHashHistory(import.meta.env.BASE_URL),
+
+  history: createWebHashHistory(), 
   routes: [
     {
       path: '/',
@@ -23,7 +23,7 @@ const router = createRouter({
     {
       path: '/home',
       name: 'home',
-      component: () => import('@/views/HomeView.vue'),
+      component: () => import('@/views/HomeView.vue'), // алиас @ работает благодаря vite.config.ts
     },
     {
       path: '/account',
@@ -33,5 +33,4 @@ const router = createRouter({
   ],
 })
 
-// 👇 ВАЖНО: экспортируем именно router, а не defineConfig
 export default router

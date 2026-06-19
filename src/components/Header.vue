@@ -42,7 +42,7 @@ import { isDark, toggleDark } from '@/composables/useTheme'
           </div>
 
           <button @click="toggleDark()">
-            {{ isDark ? '☀️ Светлая' : '🌙 Тёмная' }}
+            {{ isDark ? 'Светлая' : 'Тёмная' }}
           </button>
         </div>
 
