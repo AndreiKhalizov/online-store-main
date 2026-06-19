@@ -23,7 +23,7 @@ const router = createRouter({
     {
       path: '/home',
       name: 'home',
-      component: () => import('@/views/HomeView.vue'), // алиас @ работает благодаря vite.config.ts
+      component: () => import('@/views/HomeView.vue'),
     },
     {
       path: '/account',
