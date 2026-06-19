@@ -1,4 +1,9 @@
-@import './base.css';
+
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
 
 #app {
   max-width: none;
@@ -33,9 +38,9 @@ a, .green {
   }
 }
 
-@font-face {
+/* @font-face {
   font-family: 'Montserrat';
-  src: url('@/assets/fonts/Montserrat-Regular.ttf') format('truetype');
+  src: url('@/assets/fonts/Montserrat-Bold.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -47,8 +52,12 @@ a, .green {
   font-weight: 700;
   font-style: normal;
   font-display: swap;
-}
+} */
 
 html, body, span, h1, h2, h3, h4, h5, h6, p, br {
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
   font-family: 'Montserrat', sans-serif;
 }

@@ -1,12 +1,9 @@
-import { defineConfig } from 'vite'
-import vue from '@vitejs/plugin-vue'
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 
-
-
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  // 👇 Меняем на HashHistory, чтобы работало на GitHub Pages без 404 ошибок
+  history: createWebHashHistory(import.meta.env.BASE_URL),
   routes: [
     {
       path: '/',
@@ -26,18 +23,15 @@ const router = createRouter({
     {
       path: '/home',
       name: 'home',
-      component: () => import('../views/HomeView.vue'),
+      component: () => import('@/views/HomeView.vue'),
     },
     {
       path: '/account',
       name: 'account',
-      component: () => import('../views/Personal Account.vue'),
+      component: () => import('../views/Personal_Account.vue'),
     },
   ],
 })
 
-// https://vitejs.dev/config/
-export default defineConfig({
-  plugins: [vue()],
-  base: '/online-store-main/' // 👈 Добавьте эту строку
-})
+// 👇 ВАЖНО: экспортируем именно router, а не defineConfig
+export default router
